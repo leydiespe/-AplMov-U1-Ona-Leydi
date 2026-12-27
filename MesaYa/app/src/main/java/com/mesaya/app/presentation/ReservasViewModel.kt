@@ -19,6 +19,12 @@ import java.time.LocalDateTime
  *
  * Expone un StateFlow<ReservasUiState> que la vista observa.
  * El ViewModel sobrevive la rotación de pantalla porque extiende ViewModel.
+ *
+ * OPTIMIZACIÓN (Fase 3 — restricción de conectividad):
+ * La app trabaja con datos en memoria local. Si en el futuro se conecta a
+ * un servidor remoto, el ViewModel ya está preparado para manejar el estado
+ * de carga (cargando = true) y mostrar los datos locales mientras espera la red.
+ * Esto evita que la UI quede en blanco sin conexión.
  */
 class ReservasViewModel(repository: ReservasRepository) : ViewModel() {
 
@@ -37,8 +43,15 @@ class ReservasViewModel(repository: ReservasRepository) : ViewModel() {
         cargarReservas()
     }
 
+    /**
+     * Carga la lista desde el repositorio local.
+     * Activa el indicador de carga brevemente para preparar
+     * la UI ante una futura fuente remota.
+     */
     fun cargarReservas() {
-        _uiState.update { it.copy(reservas = obtenerReservas()) }
+        _uiState.update { it.copy(cargando = true) }
+        val lista = obtenerReservas()
+        _uiState.update { it.copy(reservas = lista, cargando = false) }
     }
 
     fun crearNuevaReserva(nombre: String, fechaHora: LocalDateTime, personas: Int) {
@@ -47,7 +60,8 @@ class ReservasViewModel(repository: ReservasRepository) : ViewModel() {
             it.copy(
                 reservas = obtenerReservas(),
                 mensaje = "Reserva creada para $nombre",
-                mostrarFormulario = false
+                mostrarFormulario = false,
+                cargando = false
             )
         }
     }

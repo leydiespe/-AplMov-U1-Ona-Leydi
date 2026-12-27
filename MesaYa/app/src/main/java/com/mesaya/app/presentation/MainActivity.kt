@@ -41,6 +41,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var btnGuardar: Button
     private lateinit var btnCancelarForm: Button
     private lateinit var tvMensaje: TextView
+    private lateinit var progressCargando: ProgressBar
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -63,14 +64,15 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun inicializarVistas() {
-        listaReservas   = findViewById(R.id.listaReservas)
-        btnNuevaReserva = findViewById(R.id.btnNuevaReserva)
+        listaReservas    = findViewById(R.id.listaReservas)
+        btnNuevaReserva  = findViewById(R.id.btnNuevaReserva)
         formNuevaReserva = findViewById(R.id.formNuevaReserva)
-        etNombre        = findViewById(R.id.etNombre)
-        etPersonas      = findViewById(R.id.etPersonas)
-        btnGuardar      = findViewById(R.id.btnGuardar)
-        btnCancelarForm = findViewById(R.id.btnCancelarForm)
-        tvMensaje       = findViewById(R.id.tvMensaje)
+        etNombre         = findViewById(R.id.etNombre)
+        etPersonas       = findViewById(R.id.etPersonas)
+        btnGuardar       = findViewById(R.id.btnGuardar)
+        btnCancelarForm  = findViewById(R.id.btnCancelarForm)
+        tvMensaje        = findViewById(R.id.tvMensaje)
+        progressCargando = findViewById(R.id.progressCargando)
     }
 
     private fun configurarBotones() {
@@ -102,6 +104,11 @@ class MainActivity : AppCompatActivity() {
     private fun observarEstado() {
         lifecycleScope.launch {
             viewModel.uiState.collect { estado ->
+
+                // OPTIMIZACIÓN: mostrar indicador de carga mientras llegan los datos
+                // Mitiga la restricción de conectividad — el usuario sabe que la app trabaja
+                progressCargando.visibility =
+                    if (estado.cargando) View.VISIBLE else View.GONE
 
                 // Actualizar visibilidad del formulario
                 formNuevaReserva.visibility =
