@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MesaYa</string>
+    <string name="btn_nueva_reserva">+ Nueva Reserva</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="hint_nombre">Nombre del cliente</string>
+    <string name="hint_personas">Número de personas</string>
+    <string name="instruccion_lista">Toca una reserva para cancelarla</string>
+    <string name="error_campos">Completa todos los campos correctamente</string>
+</resources>
