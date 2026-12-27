@@ -1,0 +1,28 @@
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Kotlin
+*.class
+*.jar
+*.war
+*.ear
+
+# Claves y secretos — NUNCA subir
+google-services.json
+keystore.jks
+*.keystore
+*.jks
+secrets.properties
+
+# Gradle
+.gradle/
+build/
