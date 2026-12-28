@@ -74,25 +74,33 @@ MesaYa permite a los usuarios **listar, crear y cancelar reservas de mesas** en 
 
 ## Capturas de Pantalla
 
-### Pantalla principal
-![Pantalla principal](screenshots/pantalla_principal.jpg)
-> Lista de reservas activas al abrir la app
-
-### Nueva reserva
-![Nueva reserva](screenshots/formulario_nueva.jpg)
-> Formulario para ingresar nombre y número de personas
-
-### Reserva creada
-![Reserva creada](screenshots/reserva_creada.jpg)
-> Mensaje de confirmación tras guardar una reserva exitosamente
-
-### Error al cancelar
-![Error cancelar](screenshots/error_cancelar.jpg)
-> La regla de negocio impide cancelar si faltan 2 horas o menos
-
-### Cancelación exitosa
-![Cancelacion exitosa](screenshots/cancelar_exitoso.jpg)
-> Cancelación correcta cuando faltan más de 2 horas para la reserva
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/pantalla_principal.jpg" width="200"/>
+      <br/><sub>Pantalla principal con lista de reservas</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/formulario_nueva.jpg" width="200"/>
+      <br/><sub>Formulario para crear una nueva reserva</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/reserva_creada.jpg" width="200"/>
+      <br/><sub>Confirmación tras guardar una reserva</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/error_cancelar.jpg" width="200"/>
+      <br/><sub>Error: no se puede cancelar con menos de 2 horas</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/cancelar_exitoso.jpg" width="200"/>
+      <br/><sub>Cancelación exitosa con más de 2 horas</sub>
+    </td>
+    <td></td>
+  </tr>
+</table>
 
 ---
 
