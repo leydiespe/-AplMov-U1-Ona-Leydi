@@ -3,12 +3,17 @@
 .gradle
 /local.properties
 /.idea
+**/.idea
 .DS_Store
 /build
 /captures
 .externalNativeBuild
 .cxx
 local.properties
+
+# Logs
+*.log
+hs_err_pid*.log
 
 # Kotlin
 *.class
