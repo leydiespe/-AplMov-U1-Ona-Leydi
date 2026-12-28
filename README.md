@@ -63,7 +63,7 @@ MesaYa permite a los usuarios **listar, crear y cancelar reservas de mesas** en 
 
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/[usuario]/AplMov-U1-Ona-Leydi.git
+   git clone https://github.com/leydiespe/-AplMov-U1-Ona-Leydi.git
    ```
 2. Abrir la carpeta `MesaYa` en **Android Studio Hedgehog** o superior.
 3. Esperar a que Gradle sincronice las dependencias.
@@ -74,7 +74,25 @@ MesaYa permite a los usuarios **listar, crear y cancelar reservas de mesas** en 
 
 ## Capturas de Pantalla
 
-> *(Agregar capturas del emulador después de compilar)*
+### Pantalla principal
+![Pantalla principal](screenshots/pantalla_principal.jpg)
+> Lista de reservas activas al abrir la app
+
+### Nueva reserva
+![Nueva reserva](screenshots/formulario_nueva.jpg)
+> Formulario para ingresar nombre y número de personas
+
+### Reserva creada
+![Reserva creada](screenshots/reserva_creada.jpg)
+> Mensaje de confirmación tras guardar una reserva exitosamente
+
+### Error al cancelar
+![Error cancelar](screenshots/error_cancelar.jpg)
+> La regla de negocio impide cancelar si faltan 2 horas o menos
+
+### Cancelación exitosa
+![Cancelacion exitosa](screenshots/cancelar_exitoso.jpg)
+> Cancelación correcta cuando faltan más de 2 horas para la reserva
 
 ---
 
@@ -83,4 +101,4 @@ MesaYa permite a los usuarios **listar, crear y cancelar reservas de mesas** en 
 - **Nombre:** Leydi Ona  
 - **Asignatura:** Aplicaciones Móviles — AplMov  
 - **Universidad:** Universidad Politécnica Salesiana  
-- **Período:** 2022  
+- **Período:** 2026 
