@@ -1,6 +1,6 @@
 # MesaYa — App de Reservas de Mesas
 
-Aplicación Android nativa desarrollada en Kotlin como parte de la Actividad 1 de la asignatura **Aplicaciones Móviles** (UPS Virtual 2022).
+Aplicación Android nativa desarrollada en Kotlin como parte de la Actividad 1 de la asignatura **Aplicaciones Móviles** (UPS Virtual 2026).
 
 ---
 
